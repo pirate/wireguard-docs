@@ -1386,6 +1386,7 @@ That keeps WireGuard termination and peer authentication on the host while forwa
 - https://golb.hplar.ch/2019/01/expose-server-vpn.html
 - https://medium.com/@jmarhee/configuring-and-managing-routes-between-multiple-networks-with-wireguard-61ad995c887c
 - https://stanislas.blog/2019/01/how-to-setup-vpn-server-wireguard-nat-ipv6/
+- https://mobile-ssh.github.io/docs/cloud-vpn/
 
 ### Papers, Articles, and Talks
 
