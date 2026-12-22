@@ -1173,6 +1173,7 @@ These are some GUI and CLI tools that wrap WireGuard to assist with config, depl
  - https://gitlab.com/BoostCookie/wgsetup
  - https://github.com/ygguser/Simple-WG-Config-Generator
  - https://nocthost.com/tools/wireguard-config-generator
+ - https://www.vpnsmith.com/en/tools/wireguard-config-generator
 
 
 ### Config Shortcuts
