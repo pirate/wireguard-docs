@@ -928,6 +928,9 @@ When deciding how to route a packet, the system chooses the most specific route 
  - peer is a relay server that routes to itself and all nodes on its local LAN  
 `AllowedIPs = 192.0.2.3/32,192.168.1.1/24`
 
+ - peer is a relay server for all internet traffic except one range (e.g. `10.0.0.0/8`): WireGuard has no exclude syntax, so list the complement as CIDR blocks (a calculator that computes this for IPv4 and IPv6: https://wg.vpnsmith.com/allowedips)  
+`AllowedIPs = 0.0.0.0/5,8.0.0.0/7,11.0.0.0/8,12.0.0.0/6,16.0.0.0/4,32.0.0.0/3,64.0.0.0/2,128.0.0.0/1`
+
 #### `PublicKey`
 
 This is the public key for the remote node, shareable with all peers.
