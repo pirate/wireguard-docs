@@ -754,6 +754,8 @@ The MTU is automatically determined from the endpoint addresses or the system de
 
 You should avoid setting this if at all possible. You almost certainly do not want 1500 here due to the encapsulation overhead.
 
+If a tunnel connects but some pages stall, check the path MTU before setting a lower value. The [WireGuard MTU calculator](https://www.vpnsmith.com/en/tools/wireguard-mtu-calculator) explains how to measure the path with a do-not-fragment ping and accounts for IPv4 or IPv6 encapsulation.
+
 See [`wg-quick(8)`](https://man7.org/linux/man-pages/man8/wg-quick.8.html).
 
 **Examples**
